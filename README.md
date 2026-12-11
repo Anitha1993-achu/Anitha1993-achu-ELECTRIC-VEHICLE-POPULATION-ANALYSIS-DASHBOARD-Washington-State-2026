@@ -1,6 +1,6 @@
 #  ELECTRIC VEHICLE POPULATION ANALYSIS DASHBOARD
 #  Washington State (2026)
-<img width="606" height="342" alt="Screenshot 2026-12-12 002512" src="https://github.com/user-attachments/assets/b40d7f15-ee83-4a3f-8dad-33dab8c070e7" />
+<img width="792" height="444" alt="Screenshot 2026-12-12 013716" src="https://github.com/user-attachments/assets/5d3094b4-c562-4faa-bedc-9f835b7654bf" />
 
 
 ## 📌 Project Overview
